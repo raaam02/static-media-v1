@@ -1,77 +1,13 @@
 {
-  "v": 1,
+  "v": 2,
   "items": [
-    {
-      "id": "c01_101",
-      "cat": "c01",
-      "title": "Lavender & Sunflower Fields",
-      "f": "c01/101.webp",
-      "t": "c01/101_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
-    },
-    {
-      "id": "c01_102",
-      "cat": "c01",
-      "title": "Rainforest Waterfall",
-      "f": "c01/102.webp",
-      "t": "c01/102_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
-    },
-    {
-      "id": "c01_103",
-      "cat": "c01",
-      "title": "Tropical Coral Reef",
-      "f": "c01/103.webp",
-      "t": "c01/103_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
-    },
-    {
-      "id": "c01_104",
-      "cat": "c01",
-      "title": "Autumn Koi Pond Bridge",
-      "f": "c01/104.webp",
-      "t": "c01/104_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
-    },
-    {
-      "id": "c01_105",
-      "cat": "c01",
-      "title": "Northern Lights Cabin",
-      "f": "c01/105.webp",
-      "t": "c01/105_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
-    },
     {
       "id": "c01_106",
       "cat": "c01",
       "title": "Lighthouse & Sailboat Bay",
       "f": "c01/106.webp",
       "t": "c01/106_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
+      "g": [3, 4, 5]
     },
     {
       "id": "c01_107",
@@ -79,11 +15,7 @@
       "title": "Mountain Lake & Red Canoe",
       "f": "c01/107.webp",
       "t": "c01/107_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
+      "g": [3, 4, 5]
     },
     {
       "id": "c05_101",
@@ -91,11 +23,7 @@
       "title": "Morning Window & Vespa Alley",
       "f": "c05/101.webp",
       "t": "c05/101_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
+      "g": [3, 4, 5]
     },
     {
       "id": "c05_102",
@@ -103,11 +31,7 @@
       "title": "Blue Door & Vintage Bicycle",
       "f": "c05/102.webp",
       "t": "c05/102_t.webp",
-      "g": [
-        3,
-        4,
-        5
-      ]
+      "g": [3, 4, 5]
     }
   ]
 }
